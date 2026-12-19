@@ -1,23 +1,20 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Game_Kraft | دنیای بازی‌ها</title>
+    <title>Game_Kraft | معرفی ۵۰ بازی برتر موبایل</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-
         body {
             font-family: Tahoma, Arial, sans-serif;
             background-color: #12091c;
-            background: -webkit-linear-gradient(top, #2a0845, #12091c);
             background: linear-gradient(to bottom, #2a0845, #12091c);
             color: #ffffff;
             padding-bottom: 40px;
             direction: rtl;
         }
-
         header {
             background-color: #6a0dad;
             background: linear-gradient(135deg, #6a0dad, #3b0066);
@@ -26,49 +23,15 @@
             border-bottom: 4px solid #9b30ff;
             box-shadow: 0 8px 20px rgba(106, 13, 173, 0.6);
         }
-
         header h1 {
             font-size: 2.4rem;
             font-weight: bold;
             color: #ffffff;
             text-shadow: 0 0 12px #9b30ff;
         }
-
         header p { font-size: 1rem; color: #e0c6ff; margin-top: 8px; }
 
-        .nav-container {
-            background-color: rgba(155, 48, 255, 0.18);
-            border: 1px solid rgba(155, 48, 255, 0.55);
-            border-radius: 16px;
-            margin: 18px auto;
-            padding: 12px;
-            max-width: 1150px;
-            text-align: center;
-            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
-        }
-
-        .cat-btn {
-            display: inline-block;
-            background-color: rgba(255, 255, 255, 0.10);
-            color: #ffffff;
-            border: 1px solid rgba(155, 48, 255, 0.5);
-            padding: 7px 14px;
-            margin: 4px 3px;
-            border-radius: 10px;
-            cursor: pointer;
-            font-family: Tahoma, Arial, sans-serif;
-            font-size: 0.9rem;
-            font-weight: bold;
-        }
-
-        .cat-btn:hover, .cat-btn.active {
-            background-color: #9b30ff;
-            border-color: #00e676;
-            box-shadow: 0 0 12px #9b30ff;
-        }
-
-        .main-content { max-width: 1150px; margin: 25px auto; padding: 0 15px; }
-
+        .main-content { max-width: 1200px; margin: 25px auto; padding: 0 15px; }
         .section-title {
             font-size: 1.5rem;
             font-weight: bold;
@@ -77,7 +40,6 @@
             padding-right: 12px;
             border-right: 5px solid #00e676;
         }
-
         .cat-desc {
             color: #cccccc;
             font-size: 0.95rem;
@@ -86,28 +48,11 @@
             line-height: 1.8;
         }
 
-        .back-btn {
-            display: inline-block;
-            background-color: #6a0dad;
-            color: #ffffff;
-            border: 1px solid #9b30ff;
-            padding: 8px 18px;
-            border-radius: 10px;
-            cursor: pointer;
-            font-family: Tahoma, Arial, sans-serif;
-            font-size: 0.9rem;
-            font-weight: bold;
-            margin-bottom: 18px;
-        }
-
-        .back-btn:hover { background-color: #4b0082; }
-
         .games-grid { text-align: center; font-size: 0; }
-
         .game-card {
             display: inline-block;
             vertical-align: top;
-            width: 290px;
+            width: 300px;
             margin: 10px;
             background-color: #ffffff;
             border-radius: 16px;
@@ -118,12 +63,10 @@
             text-align: right;
             font-size: 14px;
         }
-
         .game-card:hover {
             box-shadow: 0 12px 25px rgba(0, 230, 118, 0.45);
             border-right-color: #9b30ff;
         }
-
         .game-img-wrapper {
             width: 100%;
             height: 160px;
@@ -131,14 +74,12 @@
             position: relative;
             background-color: #2a0845;
         }
-
         .game-img-wrapper img {
             width: 100%;
             height: 100%;
             border: 0;
             display: block;
         }
-
         .game-category-tag {
             position: absolute;
             top: 10px;
@@ -150,62 +91,38 @@
             border-radius: 8px;
             font-weight: bold;
         }
-
         .game-info { padding: 14px; color: #1a1a1a; }
-
         .game-info h3 {
             font-size: 18px;
             font-weight: bold;
             margin-bottom: 8px;
             color: #2a0845;
         }
-
         .game-info p {
             font-size: 13px;
             color: #555555;
             line-height: 1.7;
             margin-bottom: 10px;
         }
-
         .game-features {
             font-size: 12px;
             color: #777777;
             margin-bottom: 12px;
         }
-
         .card-buttons { text-align: center; }
-
         .read-more {
             background-color: #00e676;
             color: #000000;
             font-weight: bold;
             font-size: 13px;
-            padding: 7px 12px;
+            padding: 8px 14px;
             border-radius: 10px;
             border: none;
             cursor: pointer;
             font-family: Tahoma, Arial, sans-serif;
             margin: 3px;
         }
-
         .read-more:hover { background-color: #00b359; }
-
-        .download-btn {
-            display: inline-block;
-            background-color: #6a0dad;
-            color: #ffffff;
-            font-weight: bold;
-            font-size: 13px;
-            padding: 7px 12px;
-            border-radius: 10px;
-            border: none;
-            cursor: pointer;
-            font-family: Tahoma, Arial, sans-serif;
-            margin: 3px;
-            text-decoration: none;
-        }
-
-        .download-btn:hover { background-color: #4b0082; }
 
         .modal-overlay {
             position: fixed;
@@ -216,9 +133,7 @@
             text-align: center;
             overflow-y: auto;
         }
-
         .modal-overlay.show { display: block; }
-
         .modal-box {
             background-color: #ffffff;
             color: #1a1a1a;
@@ -229,10 +144,8 @@
             overflow: hidden;
             border-top: 8px solid #6a0dad;
             border-bottom: 8px solid #00e676;
-            box-shadow: 0 0 40px rgba(155, 48, 255, 0.6);
             text-align: right;
         }
-
         .modal-img {
             width: 100%;
             height: 230px;
@@ -240,11 +153,8 @@
             display: block;
             background-color: #2a0845;
         }
-
         .modal-content { padding: 22px; }
-
         .modal-content h2 { color: #6a0dad; font-size: 24px; margin-bottom: 10px; }
-
         .modal-badge {
             display: inline-block;
             background-color: #00e676;
@@ -255,9 +165,7 @@
             font-size: 13px;
             margin-bottom: 14px;
         }
-
         .modal-content p { font-size: 15px; line-height: 1.9; color: #333333; margin-bottom: 14px; }
-
         .modal-info-list {
             background-color: #f2f2f2;
             border-radius: 12px;
@@ -266,28 +174,7 @@
             font-size: 13px;
             color: #333333;
         }
-
         .modal-info-list div { margin-bottom: 6px; }
-
-        .modal-buttons { text-align: center; margin-top: 10px; }
-
-        .big-download-btn {
-            display: inline-block;
-            background-color: #00e676;
-            color: #000000;
-            border: none;
-            padding: 12px 30px;
-            border-radius: 12px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            font-family: Tahoma, Arial, sans-serif;
-            text-decoration: none;
-            margin: 5px;
-        }
-
-        .big-download-btn:hover { background-color: #00b359; }
-
         .close-btn {
             background-color: #6a0dad;
             color: #ffffff;
@@ -301,9 +188,7 @@
             font-family: Tahoma, Arial, sans-serif;
             margin-top: 10px;
         }
-
         .close-btn:hover { background-color: #4b0082; }
-
         footer {
             text-align: center;
             margin-top: 50px;
@@ -318,34 +203,13 @@
 
     <header>
         <h1>🎮 Game_Kraft</h1>
-        <p>دنیای هیجان‌انگیز بازی‌ها در یک نگاه</p>
+        <p>معرفی ۵۰ بازی برتر و محبوب موبایل جهان</p>
     </header>
 
-    <div class="nav-container" id="categoryNav">
-        <button class="cat-btn active" data-cat="all">همه</button>
-        <button class="cat-btn" data-cat="استراتژی">استراتژی</button>
-        <button class="cat-btn" data-cat="فکری">فکری / پازل</button>
-        <button class="cat-btn" data-cat="اکشن">اکشن</button>
-        <button class="cat-btn" data-cat="آنلاین">آنلاین</button>
-        <button class="cat-btn" data-cat="آفلاین">آفلاین</button>
-        <button class="cat-btn" data-cat="رانندگی">رانندگی</button>
-        <button class="cat-btn" data-cat="نوستالژیک">قدیمی و نوستالژیک</button>
-        <button class="cat-btn" data-cat="داستانی">داستانی</button>
-        <button class="cat-btn" data-cat="بقا">بقا</button>
-        <button class="cat-btn" data-cat="موبایلی">📱 بازی موبایلی</button>
-    </div>
-
-    <div class="main-content" id="homePage">
-        <h2 class="section-title">🎯 همه بازی‌ها</h2>
-        <p class="cat-desc">روی هر دسته‌بندی در بالا کلیک کنید تا صفحه‌ی مخصوص آن دسته باز شود و بازی‌های آن را ببینید. برای دیدن جزئیات هر بازی روی کارت آن کلیک کنید.</p>
-        <div class="games-grid" id="homeGrid"></div>
-    </div>
-
-    <div class="main-content" id="categoryPage" style="display:none;">
-        <h2 class="section-title" id="catPageTitle"></h2>
-        <p class="cat-desc" id="catPageDesc"></p>
-        <button class="back-btn" id="backToHomeBtn">⬅ بازگشت به صفحه اصلی</button>
-        <div class="games-grid" id="categoryGrid"></div>
+    <div class="main-content">
+        <h2 class="section-title">📱 ۵۰ بازی برتر موبایلی</h2>
+        <p class="cat-desc">لیست کامل ۵۰ بازی برتر موبایل برای اندروید و iOS. روی هر کارت کلیک کنید تا توضیحات کامل، ویژگی‌ها، حجم، سازنده و امتیاز آن را ببینید.</p>
+        <div class="games-grid" id="gamesGrid"></div>
     </div>
 
     <div class="modal-overlay" id="modalOverlay">
@@ -356,10 +220,7 @@
                 <h2 id="modalTitle"></h2>
                 <p id="modalDesc"></p>
                 <div class="modal-info-list" id="modalInfoList"></div>
-                <div class="modal-buttons">
-                    <a id="modalDownloadBtn" class="big-download-btn" href="#" target="_blank">⬇ دانلود بازی</a>
-                </div>
-                <button class="close-btn" id="closeModal">بستن صفحه</button>
+                <button class="close-btn" onclick="closeGameModal()">بستن صفحه</button>
             </div>
         </div>
     </div>
@@ -369,314 +230,331 @@
     </footer>
 
     <script>
-        var categoryDescriptions = {
-            "استراتژی": "بازی‌های فکری و برنامه‌ریزی‌محور که در آن‌ها باید منابع را مدیریت کنید، قلعه بسازید، ارتش تشکیل دهید و دشمنان را شکست دهید. این بازی‌ها نیازمند تفکر عمیق، صبر و تاکتیک‌های هوشمندانه هستند.",
-            "فکری": "بازی‌های معمایی و پازلی که ذهن شما را به چالش می‌کشند. مناسب کسانی که عاشق حل معماهای پیچیده، منطقی و افزایش تمرکز هستند.",
-            "اکشن": "بازی‌های سریع و هیجان‌انگیز با مبارزات نفس‌گیر، باس‌فایت‌های مهیج و گرافیک خیره‌کننده. آماده‌ی ضربان قلب بالا باشید!",
-            "آنلاین": "بازی‌های چندنفره که می‌توانید با دوستان یا بازیکنان سراسر دنیا به رقابت بپردازید، تیم تشکیل دهید و در جدول رتبه‌بندی بالا بروید.",
-            "آفلاین": "بازی‌های تک‌نفره که بدون نیاز به اینترنت قابل اجرا هستند و تجربه‌ای داستانی، عمیق و آرامش‌بخش ارائه می‌دهند.",
-            "رانندگی": "بازی‌های سرعتی و مسابقه‌ای با ماشین‌های اسپرت، پیست‌های پرپیچ‌وخم، جاده‌های آفرودی و هیجان بی‌نهایت. گاز را تا ته فشار دهید!",
-            "نوستالژیک": "بازی‌های قدیمی و خاطره‌انگیز که یادآور دوران خوب گذشته هستند؛ گیم‌پلی کلاسیک با گرافیک پیکسلی و موسیقی‌های به‌یادماندنی.",
-            "داستانی": "بازی‌هایی با روایت قوی، شخصیت‌های جذاب و داستان مرموز که شما را تا انتها پای صفحه نگه می‌دارند و پایان‌های غافلگیرکننده دارند.",
-            "بقا": "بازی‌هایی که در آن‌ها باید در شرایط سخت زنده بمانید، منابع جمع کنید، پناهگاه بسازید، ابزار بسازید و در برابر خطرات طبیعت مقاومت کنید.",
-            "موبایلی": "بهترین بازی‌های موبایل برای گوشی‌های اندروید و iOS؛ سبک، سرگرم‌کننده و قابل اجرا روی هر گوشی. این بازی‌ها را می‌توانید در هر زمان و مکانی انجام دهید."
-        };
-
         function makeSVG(title, color1, color2, icon) {
             var svg =
             '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">' +
-                '<defs>' +
-                    '<linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">' +
-                        '<stop offset="0%" style="stop-color:' + color1 + ';stop-opacity:1" />' +
-                        '<stop offset="100%" style="stop-color:' + color2 + ';stop-opacity:1" />' +
-                    '</linearGradient>' +
-                '</defs>' +
+                '<defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">' +
+                    '<stop offset="0%" style="stop-color:' + color1 + ';stop-opacity:1" />' +
+                    '<stop offset="100%" style="stop-color:' + color2 + ';stop-opacity:1" />' +
+                '</linearGradient></defs>' +
                 '<rect width="600" height="400" fill="url(#g)" />' +
                 '<circle cx="100" cy="80" r="60" fill="rgba(255,255,255,0.08)" />' +
                 '<circle cx="500" cy="320" r="90" fill="rgba(255,255,255,0.08)" />' +
                 '<rect x="30" y="30" width="540" height="340" rx="20" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2" />' +
                 '<text x="300" y="200" font-family="Tahoma" font-size="110" text-anchor="middle" fill="#ffffff" opacity="0.9">' + icon + '</text>' +
-                '<text x="300" y="290" font-family="Tahoma" font-size="32" font-weight="bold" text-anchor="middle" fill="#ffffff">' + title + '</text>' +
+                '<text x="300" y="290" font-family="Tahoma" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">' + title + '</text>' +
             '</svg>';
             return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
         }
 
         var gamesData = [
-            // ================= استراتژی (۴ بازی) =================
-            { id: 1, title: "قلعه استراتژیک", category: "استراتژی",
-              desc: "در این بازی شما فرماندهی یک قلعه‌ی بزرگ را در دست می‌گیرید. باید منابع طبیعی مانند چوب، سنگ و طلا را جمع‌آوری کنید، دیوارهای دفاعی را مستحکم بسازید، برج‌های نگهبانی را ارتقا دهید و ارتشی از سربازان پیاده، کمانداران و سواره‌نظام تشکیل دهید. دشمنان در موج‌های متعدد به قلعه‌ی شما حمله می‌کنند و شما باید با برنامه‌ریزی دقیق، تاکتیک‌های هوشمندانه و مدیریت صحیح زمان، از قلعه دفاع کنید و در نهایت قلمرو خود را گسترش دهید.",
-              features: "تک‌نفره | نقشه‌های متنوع | ارتقای قلعه | مدیریت منابع",
-              size: "۴۵۰ مگابایت", developer: "استودیو پارسی‌گیم", rating: "۴.۵ از ۵",
-              download: "https://example.com/download/castle-strategy.zip",
-              img: "", color1: "#6a0dad", color2: "#2a0845", icon: "♜" },
+            { id: 1, title: "Clash of Clans", category: "موبایلی",
+              desc: "کلش آف کلنز یکی از محبوب‌ترین و پرطرفدارترین بازی‌های استراتژی موبایل در جهان است که توسط شرکت Supercell ساخته شده است. در این بازی شما نقش یک رئیس روستا را بازی می‌کنید و باید روستای خود را بسازید، ساختمان‌ها را ارتقا دهید، ارتشی قدرتمند از سربازان مختلف تشکیل دهید و به روستاهای دیگر بازیکنان حمله کنید. سیستم کلن و جنگ‌های کلن از جذابیت‌های اصلی این بازی است و باعث می‌شود بازیکنان ساعت‌ها درگیر آن شوند.",
+              features: "استراتژی | جنگ آنلاین | ساخت روستا | سیستم کلن",
+              size: "۲۵۰ مگابایت", developer: "Supercell", rating: "۴.۶ از ۵",
+              img: "", color1: "#6a0dad", color2: "#2a0845", icon: "🏰" },
 
-            { id: 2, title: "امپراتوری‌ساز", category: "استراتژی",
-              desc: "امپراتوری خود را از یک روستای کوچک آغاز کنید و آن را به بزرگ‌ترین تمدن تاریخ تبدیل کنید. شهرها را بسازید، جاده‌ها را گسترش دهید، با تمدن‌های همسایه تجارت کنید یا به آن‌ها اعلام جنگ دهید. سیستم دیپلماسی پیچیده‌ی بازی به شما اجازه می‌دهد پیمان‌های صلح ببندید، اتحاد تشکیل دهید یا دشمنان را غافلگیر کنید. مدیریت جمعیت، مالیات، غذا و منابع از مهم‌ترین ارکان پیشرفت در این بازی است.",
-              features: "مدیریت شهر | دیپلماسی پیشرفته | نبردهای بزرگ | ساخت‌وساز",
-              size: "۶۲۰ مگابایت", developer: "تیم توسعه‌ی آریا", rating: "۴.۷ از ۵",
-              download: "https://example.com/download/empire-builder.zip",
-              img: "", color1: "#4b0082", color2: "#1a0033", icon: "🏰" },
+            { id: 2, title: "PUBG MOBILE", category: "موبایلی",
+              desc: "پابجی موبایل یک بازی بتل رویال هیجان‌انگیز و پرطرفدار است که در آن ۱۰۰ بازیکن در یک جزیره بزرگ فرود می‌آیند و به مبارزه با یکدیگر می‌پردازند تا آخرین بازمانده باشند. گرافیک بالا، اسلحه‌های متنوع، وسایل نقلیه، نقشه‌های بزرگ و حالت‌های بازی مختلف مانند کلاسیک، آرکید و تیم‌دث‌مچ از ویژگی‌های این بازی است. امکان بازی چندنفره با دوستان و ارتباط صوتی از دیگر امکانات آن است.",
+              features: "بتل رویال | چندنفره | گرافیک بالا | سلاح‌های متنوع",
+              size: "۱.۲ گیگابایت", developer: "Level Infinite", rating: "۴.۵ از ۵",
+              img: "", color1: "#cc6600", color2: "#4d2200", icon: "🔫" },
 
-            { id: 3, title: "نبرد تمدن‌ها", category: "استراتژی",
-              desc: "فرماندهی ارتش‌ها را در دست بگیرید و در نقشه‌های تاکتیکی مختلف با دشمنان سرسخت روبه‌رو شوید. از ارتش‌های متنوع مانند پیاده‌نظام، تانک، توپخانه و نیروی هوایی استفاده کنید و با ترکیب هوشمندانه‌ی آن‌ها دشمن را غافلگیر کنید. بازی دارای حالت کمپین داستانی، حالت چندنفره آنلاین و حالت اسکرمیش است و هر نبرد نیازمند تحلیل دقیق زمین و استفاده‌ی بهینه از منابع محدود است.",
-              features: "نقشه‌های تاکتیکی | ارتش‌های متنوع | چندنفره | کمپین داستانی",
-              size: "۷۸۰ مگابایت", developer: "استودیو نوا", rating: "۴.۳ از ۵",
-              download: "https://example.com/download/civilization-war.zip",
-              img: "", color1: "#800080", color2: "#330033", icon: "⚔" },
+            { id: 3, title: "Minecraft", category: "موبایلی",
+              desc: "ماینکرفت یک بازی سندباکس بی‌نهایت و خلاقانه است که در آن می‌توانید هر چیزی که تصور می‌کنید بسازید. از بلوک‌های ساده تا سازه‌های عظیم و پیچیده، همه چیز در دستان شماست. حالت بقا شما را در برابر هیولاها و خطرات قرار می‌دهد و باید منابع جمع کنید، ابزار بسازید و پناهگاه درست کنید. حالت خلاقانه اجازه می‌دهد بدون هیچ محدودیتی هر چیزی بسازید. این بازی محبوب‌ترین بازی سندباکس جهان است.",
+              features: "سندباکس | ساخت‌وساز | بقا | خلاقیت بی‌نهایت",
+              size: "۷۰۰ مگابایت", developer: "Mojang", rating: "۴.۷ از ۵",
+              img: "", color1: "#4d8c2a", color2: "#1a3300", icon: "⛏" },
 
-            { id: 4, title: "مدیریت پادشاهی", category: "استراتژی",
-              desc: "به عنوان پادشاه، مسئولیت اداره‌ی یک پادشاهی بزرگ را بر عهده دارید. باید مالیات‌ها را تعیین کنید، به شکایات مردم رسیدگی کنید، با شورشیان مبارزه کنید و با کشورهای همسایه روابط دیپلماتیک برقرار کنید. هر تصمیم شما می‌تواند ثبات پادشاهی را تضمین کند یا آن را به سقوط بکشاند. بازی دارای سیستم اقتصادی پیچیده، رویدادهای تصادفی و پایان‌های متعدد است.",
-              features: "مدیریت مالیات | رویدادهای تصادفی | دیپلماسی | پایان‌های متعدد",
-              size: "۵۴۰ مگابایت", developer: "استودیو سلطنت", rating: "۴.۶ از ۵",
-              download: "https://example.com/download/kingdom-management.zip",
-              img: "", color1: "#663399", color2: "#220044", icon: "👑" },
+            { id: 4, title: "Brawl Stars", category: "موبایلی",
+              desc: "براول استارز یک بازی مبارزه‌ای سریع و هیجان‌انگیز از سازندگان کلش آف کلنز است. در این بازی با شخصیت‌های متنوع و باحال در حالت‌های مختلف مانند بتل رویال، جم‌گراب، توپ‌بازی و... مبارزه می‌کنید. هر شخصیت توانایی‌های ویژه‌ای دارد و بازی سریع و رقابتی است. سیستم ارتقای شخصیت‌ها، اسکین‌های متنوع و حالت‌های چندنفره از جذابیت‌های آن است.",
+              features: "مبارزه سریع | چندنفره | شخصیت‌های متنوع | رقابتی",
+              size: "۳۰۰ مگابایت", developer: "Supercell", rating: "۴.۴ از ۵",
+              img: "", color1: "#ffcc00", color2: "#664400", icon: "⭐" },
 
-            // ================= فکری (۴ بازی) =================
-            { id: 5, title: "معمای ذهن", category: "فکری",
-              desc: "یک بازی معمایی چالش‌برانگیز که ذهن شما را به چالش می‌کشد. در هر مرحله باید با استفاده از منطق، ریاضیات و خلاقیت، معماهای پیچیده را حل کنید. هر مرحله از قبلی سخت‌تر است و نیاز به تمرکز بالا و تفکر جانبی دارد. بازی دارای بیش از ۱۰۰ مرحله‌ی طراحی‌شده با دست است که هر کدام یک تجربه‌ی منحصربه‌فرد ارائه می‌دهند.",
-              features: "بیش از ۱۰۰ مرحله | معماهای منطقی | گرافیک مینیمال",
-              size: "۱۲۰ مگابایت", developer: "استودیو ذهن‌آور", rating: "۴.۶ از ۵",
-              download: "https://example.com/download/mind-puzzle.zip",
-              img: "", color1: "#00b359", color2: "#004d26", icon: "🧩" },
+            { id: 5, title: "Candy Crush Saga", category: "موبایلی",
+              desc: "کندی کراش ساگا یک بازی پازل کلاسیک و بسیار اعتیادآور است که در آن باید آب‌نبات‌های همرنگ را جفت کنید و مراحل مختلف را پشت سر بگذارید. این بازی دارای هزاران مرحله‌ی متنوع است که هر کدام چالش خاص خود را دارند. جلوه‌های رنگارنگ، موسیقی شاد و گیم‌پلی ساده اما جذاب آن باعث شده میلیون‌ها نفر در سراسر جهان به آن اعتیاد پیدا کنند. بازی مناسبی برای پر کردن اوقات فراغت است.",
+              features: "پازل | هزاران مرحله | رنگارنگ | اعتیادآور",
+              size: "۱۲۰ مگابایت", developer: "King", rating: "۴.۵ از ۵",
+              img: "", color1: "#ff3399", color2: "#660033", icon: "🍬" },
 
-            { id: 6, title: "پازل بی‌نهایت", category: "فکری",
-              desc: "قطعات پازل را کنار هم بچینید و تصاویر زیبا و رنگارنگ را کامل کنید. مراحل جدید هر روز اضافه می‌شود و شما هرگز از بازی خسته نمی‌شوید. این بازی برای همه‌ی سنین مناسب است و می‌تواند به کاهش استرس و افزایش تمرکز کمک کند. تصاویر بازی از مناظر طبیعی زیبا، شهرهای تاریخی و نقاشی‌های هنری الهام گرفته شده‌اند.",
-              features: "مراحل بی‌نهایت | گرافیک زیبا | موسیقی آرام",
-              size: "۹۰ مگابایت", developer: "استودیو رنگین‌کمان", rating: "۴.۴ از ۵",
-              download: "https://example.com/download/infinite-puzzle.zip",
-              img: "", color1: "#009966", color2: "#003322", icon: "🔢" },
+            { id: 6, title: "Subway Surfers", category: "موبایلی",
+              desc: "ساب‌وی سرفرز یک بازی دونده بی‌نهایت محبوب و پرطرفدار است که در آن باید از دست نگهبان فرار کنید، سکه جمع کنید و از موانع مختلف مانند قطارها، موانع و... عبور کنید. گرافیک رنگارنگ و شاد، گیم‌پلی سریع و اعتیادآور و شخصیت‌های متنوع از ویژگی‌های این بازی است. هر چند وقت یک‌بار هم بازی به‌روزرسانی می‌شود و شهرها و شخصیت‌های جدیدی اضافه می‌شوند.",
+              features: "دونده بی‌نهایت | گرافیک رنگارنگ | سریع | اعتیادآور",
+              size: "۱۵۰ مگابایت", developer: "SYBO Games", rating: "۴.۴ از ۵",
+              img: "", color1: "#00aa66", color2: "#003322", icon: "🏃" },
 
-            { id: 7, title: "سودوکو حرفه‌ای", category: "فکری",
-              desc: "نسخه‌ی مدرن و حرفه‌ای بازی کلاسیک سودوکو با سطوح دشواری مختلف؛ از مبتدی تا استاد بزرگ. بازی دارای حالت زمان‌دار، حالت تمرینی و حالت چالش روزانه است. سیستم راهنمای هوشمند به شما کمک می‌کند در صورت نیاز نکات و تکنیک‌های حل سودوکو را یاد بگیرید و آمار پیشرفت خود را مشاهده کنید.",
-              features: "سطوح مختلف | حالت زمان‌دار | راهنمای هوشمند | چالش روزانه",
-              size: "۶۰ مگابایت", developer: "استودیو عدد", rating: "۴.۲ از ۵",
-              download: "https://example.com/download/pro-sudoku.zip",
-              img: "", color1: "#006633", color2: "#002211", icon: "🔲" },
-
-            { id: 8, title: "کلمه‌بازی", category: "فکری",
-              desc: "با حروف داده‌شده کلمات جدید بسازید و امتیاز کسب کنید. بازی دارای هزاران مرحله، دیکشنری کامل فارسی و حالت چالش روزانه است. می‌توانید با دوستان خود رقابت کنید و رکوردهایتان را در جدول امتیازات ثبت کنید. این بازی هم سرگرم‌کننده است و هم به تقویت حافظه و دایره‌ی لغات کمک می‌کند.",
-              features: "هزاران مرحله | دیکشنری فارسی | رقابت با دوستان",
-              size: "۸۰ مگابایت", developer: "استودیو واژه", rating: "۴.۵ از ۵",
-              download: "https://example.com/download/word-game.zip",
-              img: "", color1: "#008866", color2: "#003322", icon: "🔤" },
-
-            // ================= اکشن (۴ بازی) =================
-            { id: 9, title: "نبرد سایه‌ها", category: "اکشن",
-              desc: "در دنیایی تاریک و پر از رمز و راز، نقش یک جنگجوی تنها را بازی می‌کنید که باید با شمشیر و سلاح‌های سرد به مبارزه با نیروهای شیطانی برود. مبارزات سریع و ترکیبی از ضربات و حرکات ویژه، بازی را بسیار هیجان‌انگیز کرده است. بازی دارای باس‌فایت‌های متعدد و مهیج است که هر کدام نیازمند استراتژی خاصی هستند.",
-              features: "مبارزات سریع | باس‌فایت | موسیقی حماسی | گرافیک خیره‌کننده",
-              size: "۱.۲ گیگابایت", developer: "استودیو سایه", rating: "۴.۸ از ۵",
-              download: "https://example.com/download/shadow-battle.zip",
-              img: "", color1: "#cc0000", color2: "#4d0000", icon: "⚔" },
-
-            { id: 10, title: "شکارچی هیولا", category: "اکشن",
-              desc: "به شکار هیولاهای خطرناک و افسانه‌ای بروید، سلاح‌های خود را ارتقا دهید و شهر را از خطر نجات دهید. در این بازی باید با هیولاهای متنوعی از جمله اژدها، غول‌های سنگی و هیولاهای پرنده مبارزه کنید. سیستم ارتقای سلاح به شما اجازه می‌دهد شمشیر، تبر، کمان و سلاح‌های جادویی بسازید.",
-              features: "هیولاهای متنوع | ارتقای سلاح | نقشه‌های بزرگ",
-              size: "۹۸۰ مگابایت", developer: "استودیو شکارچی", rating: "۴.۵ از ۵",
-              download: "https://example.com/download/monster-hunter.zip",
-              img: "", color1: "#990000", color2: "#330000", icon: "🐉" },
-
-            { id: 11, title: "مبارز خیابانی", category: "اکشن",
-              desc: "در خیابان‌های شهر با حریفان سرسخت مبارزه کنید و قهرمان محله شوید. بازی دارای کمبوهای متنوع و حرکات ویژه‌ی چشمگیر است. حالت داستانی بازی شما را در قالب یک مبارز جوان به دنیای زیرزمینی شهر می‌برد. با هر پیروزی، تجربه و پول دریافت می‌کنید که می‌توانید با آن حرکات جدید یاد بگیرید.",
-              features: "کمبوهای متنوع | حالت داستانی | مبارزه تن‌به‌تن",
-              size: "۵۵۰ مگابایت", developer: "استودیو مبارز", rating: "۴.۱ از ۵",
-              download: "https://example.com/download/street-fighter.zip",
-              img: "", color1: "#cc3300", color2: "#4d1100", icon: "🥊" },
-
-            { id: 12, title: "عملیات ویژه", category: "اکشن",
-              desc: "به عنوان یک سرباز نخبه در عملیات‌های ویژه علیه تروریست‌ها شرکت کنید. بازی دارای مراحل متنوع، سلاح‌های واقع‌گرایانه و هوش مصنوعی پیشرفته‌ی دشمنان است. باید با دقت هدف‌گیری کنید، از سنگرها استفاده کنید و با هم‌تیمی‌های خود هماهنگ باشید. حالت چندنفره‌ی بازی به شما اجازه می‌دهد با دوستانتان در نبردهای تیمی شرکت کنید.",
-              features: "مراحل متنوع | سلاح‌های واقع‌گرایانه | هوش مصنوعی پیشرفته | چندنفره",
-              size: "۱.۱ گیگابایت", developer: "استودیو عملیات", rating: "۴.۴ از ۵",
-              download: "https://example.com/download/special-ops.zip",
-              img: "", color1: "#b30000", color2: "#330000", icon: "🔫" },
-
-            // ================= آنلاین (۳ بازی) =================
-            { id: 13, title: "میدان نبرد آنلاین", category: "آنلاین",
-              desc: "با دوستان یا بازیکنان سراسر دنیا آنلاین بازی کنید و در میدان‌های نبرد بزرگ به رقابت بپردازید. بازی دارای حالت‌های تیمی، حالت رقابتی و حالت رتبه‌بندی جهانی است. می‌توانید تیم تشکیل دهید، با هم‌تیمی‌های خود ارتباط برقرار کنید و نقشه‌های حمله را طراحی کنید. سیستم رتبه‌بندی جهانی به شما نشان می‌دهد در بین میلیون‌ها بازیکن در چه جایگاهی قرار دارید.",
-              features: "چندنفره | رتبه‌بندی جهانی | حالت تیمی | فصل‌های جدید",
-              size: "۱.۵ گیگابایت", developer: "استودیو آنلاین", rating: "۴.۶ از ۵",
-              download: "https://example.com/download/online-battlefield.zip",
-              img: "", color1: "#0066cc", color2: "#00264d", icon: "🌐" },
-
-            { id: 14, title: "مسابقه آنلاین", category: "آنلاین",
-              desc: "در مسابقات سریع آنلاین شرکت کنید و رکوردهای جهانی را بشکنید. این بازی دارای مسابقات زنده‌ی روزانه و هفتگی است و می‌توانید با دوستان خود در حالت دوستانه رقابت کنید. جدول امتیازات جهانی نشان می‌دهد بهترین بازیکنان چه کسانی هستند. بازی از سیستم مچ‌میکینگ هوشمند استفاده می‌کند تا شما را با بازیکنانی هم‌سطح خودتان روبه‌رو کند.",
-              features: "مسابقات زنده | جدول امتیازات | حالت دوستانه | مچ‌میکینگ هوشمند",
-              size: "۸۰۰ مگابایت", developer: "استودیو مسابقه", rating: "۴.۴ از ۵",
-              download: "https://example.com/download/online-race.zip",
-              img: "", color1: "#0044aa", color2: "#001133", icon: "🏆" },
-
-            { id: 15, title: "نبرد پادشاهان آنلاین", category: "آنلاین",
-              desc: "در دنیای فانتزی، پادشاهی خود را بسازید، ارتش تشکیل دهید و با بازیکنان دیگر برای تسخیر سرزمین‌ها بجنگید. بازی دارای سیستم اتحاد، جنگ‌های گروهی و رویدادهای فصلی است. می‌توانید با دوستان خود یک اتحاد قوی تشکیل دهید و بر سرزمین‌ها حکومت کنید. هر هفته رویدادهای جدیدی برگزار می‌شود که جوایز ویژه‌ای دارند.",
-              features: "سیستم اتحاد | جنگ‌های گروهی | رویدادهای فصلی",
-              size: "۱.۳ گیگابایت", developer: "استودیو پادشاهان", rating: "۴.۵ از ۵",
-              download: "https://example.com/download/kings-online-battle.zip",
-              img: "", color1: "#0055aa", color2: "#001133", icon: "🛡" },
-
-            // ================= آفلاین (۳ بازی) =================
-            { id: 16, title: "ماجراجویی تک‌نفره", category: "آفلاین",
-              desc: "یک تجربه‌ی داستانی عمیق و فراموش‌نشدنی که بدون نیاز به اینترنت می‌توانید از آن لذت ببرید. در این بازی شما نقش یک ماجراجوی جوان را بازی می‌کنید که در دنیایی پر از رمز و راز به دنبال حقیقت است. داستان بازی دارای پیچش‌های متعدد و پایان‌های متفاوت است که بر اساس تصمیمات شما شکل می‌گیرد.",
-              features: "داستان عمیق | بدون اینترنت | پایان‌های متفاوت",
-              size: "۷۰۰ مگابایت", developer: "استودیو ماجرا", rating: "۴.۷ از ۵",
-              download: "https://example.com/download/solo-adventure.zip",
-              img: "", color1: "#9933cc", color2: "#330066", icon: "🗺" },
-
-            { id: 17, title: "ماجراهای جنگل", category: "آفلاین",
-              desc: "در جنگلی اسرارآمیز و پر از رمز و راز گم شده‌اید. باید با بررسی محیط، جمع‌آوری نشانه‌ها و حل معماهای محیطی راه خروج را پیدا کنید و رازهای پنهان جنگل را کشف کنید. بازی دارای گرافیک دست‌ساز زیبا و موسیقی آرامش‌بخش است. در طول بازی با حیوانات جنگل آشنا می‌شوید و می‌توانید با آن‌ها دوست شوید.",
-              features: "معماهای محیطی | گرافیک دست‌ساز | موسیقی آرام",
-              size: "۳۸۰ مگابایت", developer: "استودیو جنگل سبز", rating: "۴.۳ از ۵",
-              download: "https://example.com/download/forest-adventures.zip",
-              img: "", color1: "#6600cc", color2: "#220044", icon: "🌲" },
-
-            { id: 18, title: "شهر پنهان", category: "آفلاین",
-              desc: "در شهری مرموز و پنهان، به دنبال سرنخ‌هایی از گذشته بگردید و راز شهر را کشف کنید. بازی دارای محیط‌های متنوع، شخصیت‌های جذاب و داستانی گیرا است. باید با صحبت با شخصیت‌های غیربازی، بررسی اشیاء و حل معماها، حقیقت را پیدا کنید. موسیقی متن بازی بسیار زیبا و تأثیرگذار است.",
-              features: "محیط‌های متنوع | شخصیت‌های جذاب | داستان گیرا",
-              size: "۴۸۰ مگابایت", developer: "استودیو شهر", rating: "۴.۲ از ۵",
-              download: "https://example.com/download/hidden-city.zip",
-              img: "", color1: "#7700bb", color2: "#220044", icon: "🏙" },
-
-            // ================= رانندگی (۳ بازی) =================
-            { id: 19, title: "سرعت دیوانه", category: "رانندگی",
-              desc: "ماشین‌های اسپرت، پیست‌های پرپیچ‌وخم و سرعت‌های باورنکردنی. ترمزها را فراموش کنید و گاز را تا ته فشار دهید! بازی دارای ماشین‌های متنوع، پیست‌های مختلف و حالت‌های مسابقه‌ای گوناگون است. می‌توانید ماشین خود را ارتقا دهید، رنگ و قطعات آن را تغییر دهید و در مسابقات قهرمانی شرکت کنید.",
-              features: "ماشین‌های اسپرت | پیست‌های متنوع | حالت مسابقه‌ای | تیونینگ",
-              size: "۹۰۰ مگابایت", developer: "استودیو سرعت", rating: "۴.۶ از ۵",
-              download: "https://example.com/download/crazy-speed.zip",
+            { id: 7, title: "Asphalt 9: Legends", category: "موبایلی",
+              desc: "آسفالت ۹ یک بازی مسابقه‌ای با گرافیک خیره‌کننده و ماشین‌های لوکس و اسپرت است. در این بازی می‌توانید با ماشین‌های معروفی مانند فراری، لامبورگینی، پورشه و... در پیست‌های متنوع و زیبا مسابقه دهید. کنترل‌های ساده و روان، جلوه‌های ویژه‌ی زیبا و موسیقی هیجان‌انگیز تجربه‌ای فراموش‌نشدنی برای شما می‌سازد. حالت‌های چندنفره و مسابقات هفتگی نیز دارد.",
+              features: "مسابقه‌ای | گرافیک بالا | ماشین‌های لوکس | چندنفره",
+              size: "۲.۵ گیگابایت", developer: "Gameloft", rating: "۴.۵ از ۵",
               img: "", color1: "#ff6600", color2: "#662200", icon: "🏎" },
 
-            { id: 20, title: "رالی بیابان", category: "رانندگی",
-              desc: "در بیابان‌های خشک و جاده‌های خاکی رانندگی کنید و از رقبا جلو بزنید. بازی دارای جاده‌های آفرودی چالش‌برانگیز، آب‌وهوای متغیر و ماشین‌های آفرودی قدرتمند است. باید با دقت رانندگی کنید، از موانع عبور کنید و در مسابقات مختلف پیروز شوید. حالت چندنفره‌ی بازی به شما اجازه می‌دهد با دوستانتان رقابت کنید.",
-              features: "جاده‌های آفرودی | آب‌وهوای متغیر | ماشین‌های آفرودی",
-              size: "۸۵۰ مگابایت", developer: "استودیو رالی", rating: "۴.۳ از ۵",
-              download: "https://example.com/download/desert-rally.zip",
-              img: "", color1: "#cc5500", color2: "#441100", icon: "🚙" },
+            { id: 8, title: "Free Fire", category: "موبایلی",
+              desc: "فری فایر یک بازی بتل رویال سبک و سریع است که برای گوشی‌های ضعیف و متوسط نیز بهینه شده است. در این بازی ۵۰ بازیکن در یک جزیره به مبارزه می‌پردازند و شما باید با استفاده از سلاح‌ها، وسایل نقلیه و استراتژی، آخرین بازمانده باشید. حجم کم، اجرای روان روی گوشی‌های قدیمی و گیم‌پلی سریع از مزایای اصلی این بازی است که آن را محبوب کرده است.",
+              features: "بتل رویال | حجم کم | سریع | بهینه برای گوشی‌های ضعیف",
+              size: "۴۰۰ مگابایت", developer: "Garena", rating: "۴.۳ از ۵",
+              img: "", color1: "#cc3300", color2: "#440000", icon: "🔥" },
 
-            { id: 21, title: "درگ استریت", category: "رانندگی",
-              desc: "مسابقات درگ در خیابان‌های شهر؛ واکنش سریع و تعویض دنده‌ی دقیق لازم است! بازی دارای حالت شبانه، ماشین‌های تیون‌شده و مسابقات هیجان‌انگیز است. می‌توانید ماشین خود را ارتقا دهید و در برابر حریفان مختلف قرار بگیرید. هر مسابقه نیازمند تمرکز بالا و زمان‌بندی دقیق است.",
-              features: "مسابقه درگ | تیونینگ ماشین | حالت شبانه",
-              size: "۷۰۰ مگابایت", developer: "استودیو درگ", rating: "۴.۴ از ۵",
-              download: "https://example.com/download/street-drag.zip",
-              img: "", color1: "#ff3300", color2: "#550000", icon: "🏁" },
+            { id: 9, title: "Call of Duty: Mobile", category: "موبایلی",
+              desc: "کالاف دیوتی موبایل یک بازی تیراندازی اول‌شخص هیجان‌انگیز است که توسط Activision ساخته شده است. در این بازی با سلاح‌های واقع‌گرایانه و متنوع در نقشه‌های مختلف مبارزه می‌کنید. حالت‌های چندنفره، بتل رویال و زامبی از حالت‌های محبوب این بازی است. گرافیک بالا، کنترل‌های روان و بهینه‌سازی عالی از ویژگی‌های آن است که آن را به یکی از بهترین بازی‌های تیراندازی موبایل تبدیل کرده است.",
+              features: "تیراندازی | چندنفره | سلاح‌های واقعی | بتل رویال",
+              size: "۱.۵ گیگابایت", developer: "Activision", rating: "۴.۵ از ۵",
+              img: "", color1: "#333333", color2: "#000000", icon: "🎯" },
 
-            // ================= نوستالژیک (۲ بازی) =================
-            { id: 22, title: "خاطرات کنسول", category: "نوستالژیک",
-              desc: "بازی‌های قدیمی و خاطره‌انگیز دهه ۶۰ و ۷۰. گیم‌پلی کلاسیک با گرافیک پیکسلی دوست‌داشتنی و موسیقی‌های به‌یادماندنی. این مجموعه شامل ده‌ها بازی کلاسیک است که خاطرات دوران کودکی را زنده می‌کند. می‌توانید با دوستان خود در حالت دو نفره بازی کنید و از رقابت لذت ببرید.",
-              features: "گرافیک پیکسلی | موسیقی کلاسیک | گیم‌پلی نوستالژیک",
-              size: "۲۰۰ مگابایت", developer: "استودیو خاطرات", rating: "۴.۸ از ۵",
-              download: "https://example.com/download/console-memories.zip",
-              img: "", color1: "#cc9900", color2: "#4d3300", icon: "👾" },
+            { id: 10, title: "Among Us", category: "موبایلی",
+              desc: "اَمانگ آس یک بازی اجتماعی و معمایی چندنفره است که در آن یک خائن بین شما و هم‌تیمی‌هایتان پنهان شده است. باید وظایف خود را انجام دهید، به دیگران شک کنید و خائن را پیدا کنید. بازی نیازمند ارتباط و تعامل با دیگران است و بسیار سرگرم‌کننده و خنده‌دار است. حالت‌های مختلف بازی و امکان بازی با دوستان از جذابیت‌های آن است.",
+              features: "اجتماعی | چندنفره | معمایی | خنده‌دار",
+              size: "۱۵۰ مگابایت", developer: "Innersloth", rating: "۴.۲ از ۵",
+              img: "", color1: "#cc0000", color2: "#440000", icon: "🚀" },
 
-            { id: 23, title: "آرکید قدیمی", category: "نوستالژیک",
-              desc: "بازی‌های آرکید کلاسیک با سکه‌های خیالی؛ خاطرات دوران کودکی زنده می‌شود. این مجموعه شامل بازی‌های محبوب آرکید مانند پنگ، اسپیس اینویدرز، پاک‌من و... است. با گرافیک اصلی و موسیقی‌های کلاسیک، تجربه‌ای اصیل از بازی‌های قدیمی ارائه می‌دهد. حالت دو نفره‌ی بازی به شما اجازه می‌دهد با دوستانتان رقابت کنید.",
-              features: "آرکید کلاسیک | امتیازدهی | حالت دو نفره",
-              size: "۱۵۰ مگابایت", developer: "استودیو آرکید", rating: "۴.۷ از ۵",
-              download: "https://example.com/download/old-arcade.zip",
-              img: "", color1: "#996600", color2: "#332200", icon: "🕹" },
+            { id: 11, title: "Clash Royale", category: "موبایلی",
+              desc: "کلش رویال یک بازی کارتی استراتژیک سریع و رقابتی از سازندگان کلش آف کلنز است. در این بازی با استفاده از کارت‌های مختلف که شامل نیروها و جادوها هستند، به برج‌های حریف حمله می‌کنید و از برج‌های خود دفاع می‌کنید. بازی سریع، هیجان‌انگیز و نیازمند استراتژی و واکنش سریع است. سیستم کلن، مسابقات و کارت‌های جدید از جذابیت‌های آن است.",
+              features: "کارتی | استراتژیک | رقابتی | سریع",
+              size: "۲۰۰ مگابایت", developer: "Supercell", rating: "۴.۵ از ۵",
+              img: "", color1: "#0055cc", color2: "#001133", icon: "♠" },
 
-            // ================= داستانی (۳ بازی) =================
-            { id: 24, title: "راز جزیره", category: "داستانی",
-              desc: "داستانی مرموز در جزیره‌ای دورافتاده. با حل معماها و کشف نشانه‌ها، حقیقت پنهان شده را پیدا کنید. بازی دارای اتمسفر گیرا، شخصیت‌های جذاب و داستانی پر از پیچش است. باید با بررسی محیط، صحبت با شخصیت‌ها و حل معماهای مختلف، راز جزیره را کشف کنید. پایان بازی غافلگیرکننده خواهد بود.",
-              features: "داستان مرموز | معماهای محیطی | اتمسفر گیرا",
-              size: "۶۰۰ مگابایت", developer: "استودیو جزیره", rating: "۴.۵ از ۵",
-              download: "https://example.com/download/island-secret.zip",
-              img: "", color1: "#008080", color2: "#003333", icon: "🔍" },
+            { id: 12, title: "Roblox", category: "موبایلی",
+              desc: "رابلاکس یک پلتفرم بزرگ و محبوب است که در آن میلیون‌ها بازی ساخته‌شده توسط کاربران از سراسر جهان وجود دارد. شما می‌توانید با دوستانتان در این بازی‌ها شرکت کنید، بازی بسازید و خلاقیت خود را نشان دهید. از بازی‌های ماجراجویی و مسابقه‌ای تا بازی‌های نقش‌آفرینی و... همه چیز در رابلاکس پیدا می‌شود. این بازی یک دنیای بی‌نهایت از سرگرمی است.",
+              features: "پلتفرم | خلاقیت | چندنفره | بازی‌های بی‌نهایت",
+              size: "۲۰۰ مگابایت", developer: "Roblox Corporation", rating: "۴.۳ از ۵",
+              img: "", color1: "#cc0000", color2: "#440000", icon: "🧱" },
 
-            { id: 25, title: "شهر خاموش", category: "داستانی",
-              desc: "در شهری خاموش و متروکه به دنبال سرنخ‌هایی از گذشته بگردید و راز شهر را کشف کنید. بازی دارای روایت قوی، شخصیت‌های به‌یادماندنی و پایان غافلگیرکننده است. باید با کاوش در محیط، جمع‌آوری یادداشت‌ها و حل معماها، حقیقت را پیدا کنید. موسیقی متن بازی بسیار تأثیرگذار و فضا‌ساز است.",
-              features: "روایت قوی | شخصیت‌های جذاب | پایان غافلگیرکننده",
-              size: "۷۲۰ مگابایت", developer: "استودیو سکوت", rating: "۴.۶ از ۵",
-              download: "https://example.com/download/silent-city.zip",
-              img: "", color1: "#006666", color2: "#002222", icon: "🏙" },
+            { id: 13, title: "Genshin Impact", category: "موبایلی",
+              desc: "گنشین ایمپکت یک بازی نقش‌آفرینی جهان‌باز با گرافیک انیمه‌ای خیره‌کننده و داستانی عمیق است. در دنیای تیوات ماجراجویی کنید، شخصیت‌های مختلف را جمع کنید، با دشمنان بجنگید و رازهای این دنیای زیبا را کشف کنید. جهان باز بزرگ، گرافیک بالا و موسیقی بی‌نظیر از ویژگی‌های این بازی است که آن را به یکی از بهترین بازی‌های موبایل تبدیل کرده است.",
+              features: "جهان‌باز | نقش‌آفرینی | گرافیک بالا | داستان عمیق",
+              size: "۳ گیگابایت", developer: "miHoYo", rating: "۴.۴ از ۵",
+              img: "", color1: "#00aacc", color2: "#003344", icon: "🌍" },
 
-            { id: 26, title: "سفر به ناشناخته", category: "داستانی",
-              desc: "در سفری پرماجرا به سرزمین‌های ناشناخته بروید و با تمدن‌های گمشده آشنا شوید. بازی دارای داستانی حماسی، محیط‌های متنوع و شخصیت‌های فراموش‌نشدنی است. باید با حل معماها، مبارزه با دشمنان و کشف رازهای باستانی، به هدف خود برسید. این بازی تجربه‌ای فراموش‌نشدنی از یک ماجراجویی واقعی ارائه می‌دهد.",
-              features: "داستان حماسی | محیط‌های متنوع | معماهای باستانی",
-              size: "۸۰۰ مگابایت", developer: "استودیو سفر", rating: "۴.۴ از ۵",
-              download: "https://example.com/download/journey-to-unknown.zip",
-              img: "", color1: "#007777", color2: "#003333", icon: "🧭" },
+            { id: 14, title: "Stumble Guys", category: "موبایلی",
+              desc: "استامبل گایز یک بازی رقابتی و خنده‌دار است که در آن ۳۲ بازیکن از موانع مختلف عبور می‌کنند تا در نهایت یک نفر برنده شود. گرافیک کارتونی، گیم‌پلی ساده و سرگرم‌کننده و شخصیت‌های بامزه از ویژگی‌های آن است. این بازی مناسب برای بازی با دوستان و خانواده است و لحظات خوشی را رقم می‌زند.",
+              features: "رقابتی | موانع | کارتونی | خنده‌دار",
+              size: "۲۰۰ مگابایت", developer: "Scopely", rating: "۴.۲ از ۵",
+              img: "", color1: "#ffcc00", color2: "#664400", icon: "🏃‍♂️" },
 
-            // ================= بقا (۳ بازی) =================
-            { id: 27, title: "جزیره گمشده", category: "بقا",
-              desc: "در یک جزیره متروکه گیر کرده‌اید. باید منابع جمع کنید، پناهگاه بسازید و در برابر خطرات زنده بمانید. بازی دارای سیستم ساخت‌وساز، چرخه‌ی روز و شب و مدیریت منابع است. باید غذا پیدا کنید، آب تهیه کنید، از حیوانات وحشی فرار کنید و با تغییرات آب‌وهوا سازگار شوید. هدف نهایی، ساخت یک قایق و فرار از جزیره است.",
-              features: "سیستم ساخت‌وساز | چرخه روز و شب | مدیریت منابع",
-              size: "۹۰۰ مگابایت", developer: "استودیو جزیره", rating: "۴.۷ از ۵",
-              download: "https://example.com/download/lost-island.zip",
-              img: "", color1: "#336600", color2: "#112200", icon: "⛺" },
+            { id: 15, title: "Geometry Dash", category: "موبایلی",
+              desc: "جئومتری دش یک بازی پلتفرمر ریتمیک و بسیار چالش‌برانگیز است. در این بازی باید با یک مربع از موانع مختلف عبور کنید و با ریتم موسیقی هماهنگ باشید. مراحل سخت و اعتیادآور بازی باعث می‌شود بازیکنان ساعت‌ها برای رد کردن یک مرحله تلاش کنند. گرافیک ساده اما جذاب و موسیقی‌های ریتمیک از ویژگی‌های آن است.",
+              features: "ریتمیک | چالش‌برانگیز | پلتفرمر | اعتیادآور",
+              size: "۱۰۰ مگابایت", developer: "RobTop Games", rating: "۴.۶ از ۵",
+              img: "", color1: "#ff6600", color2: "#662200", icon: "🔷" },
 
-            { id: 28, title: "جنگل مرگبار", category: "بقا",
-              desc: "در جنگلی پر از خطر باید غذا پیدا کنید، از حیوانات وحشی فرار کنید و زنده بمانید. بازی دارای محیط‌های متنوع، سیستم ساخت ابزار و هوش مصنوعی پیشرفته‌ی حیوانات است. باید با استفاده از منابع طبیعی، ابزار و سلاح بسازید و در برابر خطرات جنگل مقاومت کنید. هر روز چالش‌های جدیدی برای بقا وجود دارد.",
-              features: "حیوانات وحشی | ساخت ابزار | بقا در طبیعت",
-              size: "۸۲۰ مگابایت", developer: "استودیو طبیعت", rating: "۴.۵ از ۵",
-              download: "https://example.com/download/deadly-forest.zip",
-              img: "", color1: "#264d00", color2: "#0d1a00", icon: "🌿" },
+            { id: 16, title: "8 Ball Pool", category: "موبایلی",
+              desc: "۸ بال پول یک بازی بیلیارد آنلاین محبوب و پرطرفدار است. در این بازی با بازیکنان سراسر دنیا به صورت آنلاین بازی می‌کنید، سکه کسب می‌کنید و در جدول رتبه‌بندی بالا می‌روید. کنترل ساده و روان بازی باعث شده افراد در هر سنی بتوانند از آن لذت ببرند. حالت‌های مختلف بازی و میزهای متنوع از جذابیت‌های آن است.",
+              features: "بیلیارد | آنلاین | رتبه‌بندی | ساده و روان",
+              size: "۱۰۰ مگابایت", developer: "Miniclip", rating: "۴.۵ از ۵",
+              img: "", color1: "#006633", color2: "#002211", icon: "🎱" },
 
-            { id: 29, title: "بقا در شهر", category: "بقا",
-              desc: "در شهری پر از زامبی‌ها گرفتار شده‌اید. باید منابع جمع کنید، پناهگاه بسازید و با زامبی‌ها مبارزه کنید. بازی دارای سیستم ساخت‌وساز، مبارزات هیجان‌انگیز و مدیریت منابع است. باید با استفاده از هر چیزی که پیدا می‌کنید، سلاح و ابزار بسازید و در برابر موج‌های زامبی مقاومت کنید. هدف نهایی، پیدا کردن راهی برای فرار از شهر است.",
-              features: "زامبی‌ها | ساخت‌وساز | مبارزات هیجان‌انگیز",
-              size: "۱.۱ گیگابایت", developer: "استودیو بقا", rating: "۴.۶ از ۵",
-              download: "https://example.com/download/city-survival.zip",
-              img: "", color1: "#3a3a00", color2: "#1a1a00", icon: "🧟" },
+            { id: 17, title: "Temple Run 2", category: "موبایلی",
+              desc: "تمپل ران ۲ یک بازی دونده بی‌نهایت کلاسیک و محبوب است. در این بازی از دست هیولاها و نگهبانان معبد فرار می‌کنید، سکه جمع می‌کنید و از موانع مختلف عبور می‌کنید. گرافیک زیبا، گیم‌پلی سریع و هیجان‌انگیز و شخصیت‌های متنوع از ویژگی‌های آن است. این بازی یکی از پرفروش‌ترین و محبوب‌ترین بازی‌های موبایل در طول تاریخ است.",
+              features: "دونده | کلاسیک | سریع | هیجان‌انگیز",
+              size: "۱۲۰ مگابایت", developer: "Imangi Studios", rating: "۴.۳ از ۵",
+              img: "", color1: "#996600", color2: "#332200", icon: "🏃" },
 
-            // ================= موبایلی (۶ بازی) =================
-            { id: 30, title: "ماجراجویی موبایلی", category: "موبایلی",
-              desc: "یک بازی ماجراجویی سبک و سرگرم‌کننده برای گوشی‌های موبایل. در این بازی باید در دنیایی رنگارنگ به ماجراجویی بپردازید، سکه‌ها را جمع کنید و از موانع عبور کنید. بازی دارای کنترل‌های ساده‌ی لمسی، گرافیک زیبا و مراحل متنوع است. مناسب برای اوقات فراغت و بازی‌های کوتاه. بازی کاملاً آفلاین است و نیازی به اینترنت ندارد.",
-              features: "کنترل لمسی ساده | گرافیک زیبا | مراحل متنوع | آفلاین",
-              size: "۸۰ مگابایت", developer: "استودیو موبایل", rating: "۴.۴ از ۵",
-              download: "https://example.com/download/mobile-adventure.apk",
-              img: "", color1: "#ff3399", color2: "#660033", icon: "📱" },
+            { id: 18, title: "Plants vs Zombies 2", category: "موبایلی",
+              desc: "گیاهان در برابر زامبی‌ها ۲ یک بازی دفاعی و استراتژیک بامزه و سرگرم‌کننده است. در این بازی با کاشتن گیاهان مختلف در باغ خود از خانه‌تان در برابر موج‌های زامبی‌ها دفاع می‌کنید. هر گیاه توانایی خاص خود را دارد و باید با استراتژی مناسب از آن‌ها استفاده کنید. مراحل متنوع، شخصیت‌های بامزه و گرافیک زیبا از ویژگی‌های این بازی محبوب است.",
+              features: "دفاعی | استراتژیک | بامزه | مراحل متنوع",
+              size: "۲۵۰ مگابایت", developer: "EA", rating: "۴.۴ از ۵",
+              img: "", color1: "#339900", color2: "#113300", icon: "🌻" },
 
-            { id: 31, title: "مسابقه موبایلی", category: "موبایلی",
-              desc: "یک بازی مسابقه‌ای هیجان‌انگیز برای موبایل با گرافیک سه‌بعدی زیبا. ماشین‌های متنوع، پیست‌های جذاب و کنترل‌های روان از ویژگی‌های این بازی است. می‌توانید ماشین خود را ارتقا دهید و در مسابقات مختلف شرکت کنید. حالت چندنفره‌ی آنلاین به شما اجازه می‌دهد با دوستانتان رقابت کنید. بازی حجم کمی دارد و روی اکثر گوشی‌ها اجرا می‌شود.",
-              features: "گرافیک سه‌بعدی | ماشین‌های متنوع | حالت آنلاین | حجم کم",
-              size: "۱۲۰ مگابایت", developer: "استودیو موبایل", rating: "۴.۶ از ۵",
-              download: "https://example.com/download/mobile-racing.apk",
-              img: "", color1: "#ff6600", color2: "#662200", icon: "🏎" },
+            { id: 19, title: "Angry Birds 2", category: "موبایلی",
+              desc: "انگری بردز ۲ یک بازی پازل فیزیکی محبوب و کلاسیک است. در این بازی با پرتاب پرندگان خشمگین به سمت سازه‌های خوک‌ها، آن‌ها را نابود می‌کنید. هر پرنده توانایی ویژه‌ای دارد و باید با دقت و استراتژی از آن‌ها استفاده کنید. مراحل متنوع، گرافیک زیبا و گیم‌پلی اعتیادآور از ویژگی‌های این بازی است که میلیون‌ها نفر را در سراسر جهان عاشق خود کرده است.",
+              features: "پازل | فیزیکی | کلاسیک | اعتیادآور",
+              size: "۱۵۰ مگابایت", developer: "Rovio", rating: "۴.۳ از ۵",
+              img: "", color1: "#cc0000", color2: "#440000", icon: "🐦" },
 
-            { id: 32, title: "پازل موبایلی", category: "موبایلی",
-              desc: "یک بازی پازل جذاب و سرگرم‌کننده برای موبایل با صدها مرحله‌ی متنوع. باید با جابه‌جایی اشیاء، آن‌ها را در یک ردیف قرار دهید و امتیاز کسب کنید. بازی دارای گرافیک رنگارنگ، جلوه‌های ویژه‌ی زیبا و موسیقی آرامش‌بخش است. مناسب برای همه‌ی سنین و اوقات فراغت. بازی کاملاً آفلاین است و نیازی به اینترنت ندارد.",
-              features: "صدها مرحله | گرافیک رنگارنگ | جلوه‌های ویژه | آفلاین",
-              size: "۵۰ مگابایت", developer: "استودیو پازل", rating: "۴.۵ از ۵",
-              download: "https://example.com/download/mobile-puzzle.apk",
-              img: "", color1: "#9933ff", color2: "#330066", icon: "🧩" },
+            { id: 20, title: "Hill Climb Racing 2", category: "موبایلی",
+              desc: "هیل کلایم ریسینگ ۲ یک بازی مسابقه‌ای فیزیکی و سرگرم‌کننده است. در این بازی با ماشین‌های مختلف در تپه‌ها و جاده‌های چالش‌برانگیز رانندگی می‌کنید و باید تعادل ماشین را حفظ کنید. حالت چندنفره‌ی آنلاین، ماشین‌های متنوع و مراحل مختلف از ویژگی‌های آن است. این بازی مناسب برای همه‌ی سنین است و لحظات خوشی را رقم می‌زند.",
+              features: "مسابقه‌ای | فیزیکی | چندنفره | سرگرم‌کننده",
+              size: "۱۰۰ مگابایت", developer: "Fingersoft", rating: "۴.۴ از ۵",
+              img: "", color1: "#cc6600", color2: "#442200", icon: "🚗" },
 
-            { id: 33, title: "تیراندازی موبایلی", category: "موبایلی",
-              desc: "یک بازی تیراندازی اول‌شخص هیجان‌انگیز برای موبایل. با دشمنان مبارزه کنید، سلاح‌های خود را ارتقا دهید و مراحل مختلف را پشت سر بگذارید. بازی دارای کنترل‌های لمسی روان، گرافیک خوب و مراحل متنوع است. حالت چندنفره‌ی آنلاین به شما اجازه می‌دهد با دوستانتان در نبردهای تیمی شرکت کنید. حجم بازی مناسب و روی اکثر گوشی‌ها اجرا می‌شود.",
-              features: "تیراندازی اول‌شخص | کنترل لمسی | حالت آنلاین",
-              size: "۱۵۰ مگابایت", developer: "استودیو شوتر", rating: "۴.۳ از ۵",
-              download: "https://example.com/download/mobile-shooter.apk",
-              img: "", color1: "#cc0033", color2: "#440011", icon: "🎯" },
+            { id: 21, title: "Dream League Soccer", category: "موبایلی",
+              desc: "دریم لیگ ساکر یک بازی فوتبالی محبوب و پرطرفدار است. در این بازی تیم رؤیایی خود را بسازید، بازیکنان معروف را خریداری کنید، تاکتیک‌ها را تنظیم کنید و در لیگ‌ها و مسابقات مختلف قهرمان شوید. گرافیک خوب، گیم‌پلی روان و کنترل‌های ساده از ویژگی‌های آن است. این بازی یکی از بهترین بازی‌های فوتبالی موبایل به شمار می‌رود.",
+              features: "فوتبال | مدیریت تیم | رقابتی | لیگ‌ها",
+              size: "۳۰۰ مگابایت", developer: "First Touch Games", rating: "۴.۴ از ۵",
+              img: "", color1: "#00aa00", color2: "#003300", icon: "⚽" },
 
-            { id: 34, title: "مدیریت شهر موبایلی", category: "موبایلی",
-              desc: "یک بازی مدیریت شهری سرگرم‌کننده برای موبایل. شهر خود را بسازید، ساختمان‌ها را ارتقا دهید، به شهروندان خدمات ارائه دهید و شهر را به یک мегаپلیس تبدیل کنید. بازی دارای گرافیک زیبا، رابط کاربری ساده و مراحل متنوع است. می‌توانید شهر خود را با دوستانتان مقایسه کنید و در جدول رتبه‌بندی بالا بروید.",
-              features: "مدیریت شهر | ارتقای ساختمان‌ها | گرافیک زیبا | رتبه‌بندی",
-              size: "۱۰۰ مگابایت", developer: "استودیو شهر موبایل", rating: "۴.۴ از ۵",
-              download: "https://example.com/download/mobile-city-management.apk",
-              img: "", color1: "#00aa66", color2: "#003322", icon: "🏙" },
+            { id: 22, title: "Mortal Kombat Mobile", category: "موبایلی",
+              desc: "مورتال کمبت موبایل یک بازی مبارزه‌ای هیجان‌انگیز و خونین است. در این بازی با شخصیت‌های افسانه‌ای و محبوب این سری مانند اسکورپیون، ساب‌زیرو و... مبارزه می‌کنید، کمبوهای مختلف می‌زنید و در مسابقات شرکت می‌کنید. گرافیک بالا، مبارزات سریع و شخصیت‌های متنوع از ویژگی‌های آن است که آن را به یکی از بهترین بازی‌های مبارزه‌ای موبایل تبدیل کرده است.",
+              features: "مبارزه‌ای | خونین | شخصیت‌های افسانه‌ای | گرافیک بالا",
+              size: "۱ گیگابایت", developer: "Warner Bros", rating: "۴.۳ از ۵",
+              img: "", color1: "#990000", color2: "#330000", icon: "🥊" },
 
-            { id: 35, title: "کارت بازی موبایلی", category: "موبایلی",
-              desc: "یک بازی کارتی استراتژیک و سرگرم‌کننده برای موبایل. با جمع‌آوری کارت‌های مختلف، تشکیل دک و مبارزه با حریفان، در دنیای کارت‌ها به یک قهرمان تبدیل شوید. بازی دارای کارت‌های متنوع، حالت‌های مختلف و سیستم رتبه‌بندی آنلاین است. می‌توانید با دوستانتان بازی کنید و کارت‌های خود را با آن‌ها مبادله کنید.",
-              features: "کارت‌های متنوع | حالت آنلاین | سیستم رتبه‌بندی | مبادله کارت",
-              size: "۹۰ مگابایت", developer: "استودیو کارت", rating: "۴.۵ از ۵",
-              download: "https://example.com/download/mobile-card-game.apk",
-              img: "", color1: "#6600cc", color2: "#220044", icon: "🃏" }
+            { id: 23, title: "Pokémon GO", category: "موبایلی",
+              desc: "پوکمون گو یک بازی واقعیت افزوده محبوب است که در آن با استفاده از GPS گوشی خود در دنیای واقعی به شکار پوکمون‌ها می‌روید. می‌توانید پوکمون‌ها را بگیرید، آن‌ها را ارتقا دهید و با سایر بازیکنان در باشگاه‌ها مبارزه کنید. این بازی باعث می‌شود از خانه بیرون بزنید، پیاده‌روی کنید و در حین بازی از طبیعت لذت ببرید.",
+              features: "واقعیت افزوده | شکار | ماجراجویی | GPS",
+              size: "۴۰۰ مگابایت", developer: "Niantic", rating: "۴.۲ از ۵",
+              img: "", color1: "#ffcc00", color2: "#664400", icon: "⚡" },
+
+            { id: 24, title: "FIFA Mobile", category: "موبایلی",
+              desc: "فیفا موبایل یک بازی فوتبالی رسمی از شرکت EA Sports است. در این بازی تیم خود را بسازید، بازیکنان واقعی و معروف جهان را استخدام کنید و در مسابقات آنلاین و آفلاین شرکت کنید. گرافیک بالا، گیم‌پلی واقع‌گرایانه و حالت‌های مختلف بازی از ویژگی‌های آن است. این بازی برای علاقه‌مندان به فوتبال و بازی‌های ورزشی بسیار جذاب است.",
+              features: "فوتبال | بازیکنان واقعی | آنلاین | گرافیک بالا",
+              size: "۱.۵ گیگابایت", developer: "EA Sports", rating: "۴.۳ از ۵",
+              img: "", color1: "#0066cc", color2: "#001133", icon: "⚽" },
+
+            { id: 25, title: "Cut the Rope 2", category: "موبایلی",
+              desc: "کات د روپ ۲ یک بازی پازل فیزیکی و بامزه با گرافیک کارتونی زیبا است. در این بازی باید با بریدن طناب‌ها، آب‌نبات را به دهان اُم‌نوم (موجود سبز بامزه) برسانید. مراحل مختلف با موانع و چالش‌های خاص خود، بازی را جذاب و سرگرم‌کننده کرده است. این بازی مناسب برای همه‌ی سنین است و می‌تواند ساعاتی شما را سرگرم کند.",
+              features: "پازل | فیزیکی | کارتونی | سرگرم‌کننده",
+              size: "۱۰۰ مگابایت", developer: "ZeptoLab", rating: "۴.۴ از ۵",
+              img: "", color1: "#00aa66", color2: "#003322", icon: "🍭" },
+
+            // ===== ۲۵ بازی جدید اضافه شده =====
+            { id: 26, title: "Fortnite", category: "موبایلی",
+              desc: "فورتنایت یک بازی بتل رویال و ساخت‌وساز محبوب و پرطرفدار است که در آن ۱۰۰ بازیکن در یک جزیره به مبارزه می‌پردازند. ویژگی منحصربه‌فرد این بازی، سیستم ساخت‌وساز آن است که به شما اجازه می‌دهد در لحظه دیوار، پله و پناهگاه بسازید و از خود دفاع کنید. گرافیک کارتونی زیبا، به‌روزرسانی‌های مداوم و حالت‌های متنوع از جذابیت‌های آن است.",
+              features: "بتل رویال | ساخت‌وساز | گرافیک کارتونی | به‌روزرسانی مداوم",
+              size: "۲ گیگابایت", developer: "Epic Games", rating: "۴.۴ از ۵",
+              img: "", color1: "#6600cc", color2: "#220044", icon: "🏗" },
+
+            { id: 27, title: "League of Legends: Wild Rift", category: "موبایلی",
+              desc: "لیگ آو لجندز: وایلد ریفت نسخه‌ی موبایلی بازی محبوب لیگ آو لجندز است. در این بازی با تیم خود در نبردهای ۵ نفره در برابر تیم حریف مبارزه می‌کنید و باید با استراتژی و هماهنگی، نکسوس حریف را نابود کنید. شخصیت‌های متنوع، گرافیک بالا و گیم‌پلی عمیق از ویژگی‌های آن است. این بازی یکی از بهترین بازی‌های MOBA موبایل است.",
+              features: "MOBA | تیمی | شخصیت‌های متنوع | گرافیک بالا",
+              size: "۲.۵ گیگابایت", developer: "Riot Games", rating: "۴.۵ از ۵",
+              img: "", color1: "#0055aa", color2: "#001133", icon: "⚔" },
+
+            { id: 28, title: "Apex Legends Mobile", category: "موبایلی",
+              desc: "ایپکس لجندز موبایل یک بازی بتل رویال سریع و هیجان‌انگیز است که در آن ۶۰ بازیکن در تیم‌های سه‌نفره به مبارزه می‌پردازند. شخصیت‌های منحصربه‌فرد با توانایی‌های ویژه، گیم‌پلی سریع و گرافیک بالا از ویژگی‌های آن است. این بازی یکی از بهترین بازی‌های بتل رویال موبایل است که تجربه‌ای متفاوت ارائه می‌دهد.",
+              features: "بتل رویال | تیمی | شخصیت‌های ویژه | سریع",
+              size: "۲ گیگابایت", developer: "Respawn Entertainment", rating: "۴.۳ از ۵",
+              img: "", color1: "#cc0000", color2: "#440000", icon: "🎮" },
+
+            { id: 29, title: "Hay Day", category: "موبایلی",
+              desc: "هی دی یک بازی مدیریت مزرعه آرامش‌بخش و سرگرم‌کننده از سازندگان کلش آف کلنز است. در این بازی مزرعه‌ی خود را بسازید، محصولات کشاورزی بکارید، حیوانات پرورش دهید و با دیگران تجارت کنید. گرافیک زیبا و رنگارنگ، موسیقی آرامش‌بخش و گیم‌پلی ساده از ویژگی‌های آن است. این بازی مناسب برای کسانی است که به دنبال یک بازی آرام و سرگرم‌کننده هستند.",
+              features: "مدیریت مزرعه | آرامش‌بخش | تجارت | گرافیک زیبا",
+              size: "۲۰۰ مگابایت", developer: "Supercell", rating: "۴.۴ از ۵",
+              img: "", color1: "#66aa00", color2: "#224400", icon: "🌾" },
+
+            { id: 30, title: "Clash of Kings", category: "موبایلی",
+              desc: "کلش آو کینگز یک بازی استراتژی و جنگی محبوب است که در آن پادشاهی خود را بسازید، ارتش تشکیل دهید و با بازیکنان دیگر برای تسخیر سرزمین‌ها بجنگید. سیستم اتحاد، جنگ‌های بزرگ و رویدادهای متنوع از ویژگی‌های آن است. گرافیک بالا و گیم‌پلی عمیق از جذابیت‌های این بازی است.",
+              features: "استراتژی | جنگی | اتحاد | گرافیک بالا",
+              size: "۵۰۰ مگابایت", developer: "Elex", rating: "۴.۲ از ۵",
+              img: "", color1: "#663300", color2: "#221100", icon: "👑" },
+
+            { id: 31, title: "Mobile Legends: Bang Bang", category: "موبایلی",
+              desc: "موبایل لجندز: بنگ بنگ یک بازی MOBA محبوب و پرطرفدار است که در آن دو تیم پنج‌نفره در برابر هم مبارزه می‌کنند. هدف نابود کردن پایگاه حریف است. شخصیت‌های متنوع، گرافیک خوب و گیم‌پلی سریع از ویژگی‌های آن است. این بازی یکی از محبوب‌ترین بازی‌های موبایل در آسیا و جهان است.",
+              features: "MOBA | تیمی | شخصیت‌های متنوع | رقابتی",
+              size: "۱.۵ گیگابایت", developer: "Moonton", rating: "۴.۴ از ۵",
+              img: "", color1: "#0066aa", color2: "#001133", icon: "⚔" },
+
+            { id: 32, title: "The Sims FreePlay", category: "موبایلی",
+              desc: "سیمز فری‌پلی یک بازی شبیه‌سازی زندگی محبوب است. در این بازی شهر خود را بسازید، شخصیت‌های مختلف خلق کنید، خانه‌های زیبا بسازید و زندگی آن‌ها را مدیریت کنید. آزادی عمل بالا، گرافیک خوب و گیم‌پلی عمیق از ویژگی‌های آن است. این بازی برای کسانی که عاشق بازی‌های شبیه‌سازی و خلاقیت هستند بسیار جذاب است.",
+              features: "شبیه‌سازی | خلاقیت | مدیریت زندگی | آزادی عمل",
+              size: "۵۰۰ مگابایت", developer: "EA", rating: "۴.۲ از ۵",
+              img: "", color1: "#00aa88", color2: "#003322", icon: "🏠" },
+
+            { id: 33, title: "Homescapes", category: "موبایلی",
+              desc: "هوم‌اسکیپس یک بازی پازل و طراحی داخلی است. در این بازی با حل معماهای پازلی، سکه و ستاره کسب می‌کنید و با آن‌ها خانه‌ی خود را بازسازی و دکوراسیون آن را عوض می‌کنید. داستان جذاب، گرافیک زیبا و گیم‌پلی سرگرم‌کننده از ویژگی‌های آن است. این بازی ترکیبی از پازل و خلاقیت است.",
+              features: "پازل | طراحی داخلی | داستان جذاب | گرافیک زیبا",
+              size: "۲۰۰ مگابایت", developer: "Playrix", rating: "۴.۵ از ۵",
+              img: "", color1: "#cc6600", color2: "#442200", icon: "🏡" },
+
+            { id: 34, title: "Gardenscapes", category: "موبایلی",
+              desc: "گاردن‌اسکیپس یک بازی پازل و باغبانی محبوب است. در این بازی با حل معماهای پازلی، به آستین کمک می‌کنید تا باغ قدیمی و زیبای خانوادگی‌اش را بازسازی کند. داستان جذاب، گرافیک زیبا و گیم‌پلی سرگرم‌کننده از ویژگی‌های آن است. این بازی یکی از محبوب‌ترین بازی‌های پازلی جهان است.",
+              features: "پازل | باغبانی | داستان جذاب | گرافیک زیبا",
+              size: "۲۰۰ مگابایت", developer: "Playrix", rating: "۴.۵ از ۵",
+              img: "", color1: "#33aa00", color2: "#113300", icon: "🌳" },
+
+            { id: 35, title: "Fruit Ninja", category: "موبایلی",
+              desc: "فروت نینجا یک بازی کلاسیک و محبوب است که در آن با کشیدن انگشت روی صفحه، میوه‌ها را نصف می‌کنید. باید از بریدن بمب‌ها خودداری کنید و در زمان محدود امتیاز کسب کنید. گیم‌پلی ساده، سریع و اعتیادآور از ویژگی‌های آن است. این بازی یکی از محبوب‌ترین بازی‌های موبایل در طول تاریخ است.",
+              features: "کلاسیک | سریع | ساده | اعتیادآور",
+              size: "۸۰ مگابایت", developer: "Halfbrick Studios", rating: "۴.۴ از ۵",
+              img: "", color1: "#cc3300", color2: "#440000", icon: "🍉" },
+
+            { id: 36, title: "Jetpack Joyride", category: "موبایلی",
+              desc: "جت‌پک جوی‌راید یک بازی دونده بی‌نهایت محبوب و سرگرم‌کننده است. در این بازی با جت‌پک از دست نگهبانان فرار می‌کنید، سکه جمع می‌کنید و از موانع عبور می‌کنید. گرافیک کارتونی زیبا، گیم‌پلی سریع و اعتیادآور و شخصیت‌های بامزه از ویژگی‌های آن است.",
+              features: "دونده | کارتونی | سریع | اعتیادآور",
+              size: "۸۰ مگابایت", developer: "Halfbrick Studios", rating: "۴.۳ از ۵",
+              img: "", color1: "#0066cc", color2: "#001133", icon: "🚀" },
+
+            { id: 37, title: "Bloons TD 6", category: "موبایلی",
+              desc: "بلونز تی‌دی ۶ یک بازی دفاعی برجی محبوب و استراتژیک است. در این بازی باید با استفاده از میمون‌ها و برج‌های مختلف، از مسیر خود در برابر موج‌های بادکنک‌ها دفاع کنید. استراتژی عمیق، مراحل متنوع و گرافیک زیبا از ویژگی‌های آن است. این بازی یکی از بهترین بازی‌های دفاعی موبایل است.",
+              features: "دفاعی | برجی | استراتژیک | مراحل متنوع",
+              size: "۳۰۰ مگابایت", developer: "Ninja Kiwi", rating: "۴.۵ از ۵",
+              img: "", color1: "#aa6600", color2: "#332200", icon: "🎈" },
+
+            { id: 38, title: "Dead Cells", category: "موبایلی",
+              desc: "دد سلز یک بازی اکشن راگ‌لایک چالش‌برانگیز و هیجان‌انگیز است. در این بازی در نقش یک جنگجوی بی‌نام در جزیره‌ای مرموز مبارزه می‌کنید. مراحل تصادفی، مبارزات سریع و سخت، گرافیک پیکسلی زیبا و گیم‌پلی عمیق از ویژگی‌های آن است. این بازی یکی از بهترین بازی‌های اکشن موبایل است.",
+              features: "اکشن | راگ‌لایک | چالش‌برانگیز | گرافیک پیکسلی",
+              size: "۵۰۰ مگابایت", developer: "Motion Twin", rating: "۴.۶ از ۵",
+              img: "", color1: "#6633cc", color2: "#220044", icon: "⚔" },
+
+            { id: 39, title: "Sky: Children of the Light", category: "موبایلی",
+              desc: "اسکای: فرزندان نور یک بازی ماجراجویی و هنری زیبا و آرامش‌بخش است. در این بازی در دنیایی زیبا و شاعرانه پرواز می‌کنید، با دیگران ارتباط برقرار می‌کنید و رازهای دنیا را کشف می‌کنید. گرافیک خیره‌کننده، موسیقی بی‌نظیر و گیم‌پلی آرامش‌بخش از ویژگی‌های آن است. این بازی تجربه‌ای متفاوت و هنری ارائه می‌دهد.",
+              features: "ماجراجویی | هنری | آرامش‌بخش | گرافیک خیره‌کننده",
+              size: "۶۰۰ مگابایت", developer: "thatgamecompany", rating: "۴.۶ از ۵",
+              img: "", color1: "#00aacc", color2: "#003344", icon: "🕊" },
+
+            { id: 40, title: "Alto's Odyssey", category: "موبایلی",
+              desc: "آلتوس ادیسه یک بازی دونده بی‌نهایت هنری و آرامش‌بخش است. در این بازی در یک دنیای زیبا و شاعرانه با اسکیت‌بورد از تپه‌ها و موانع عبور می‌کنید. گرافیک مینیمال و زیبا، موسیقی آرامش‌بخش و گیم‌پلی ساده از ویژگی‌های آن است. این بازی تجربه‌ای آرام و لذت‌بخش ارائه می‌دهد.",
+              features: "دونده | هنری | آرامش‌بخش | گرافیک مینیمال",
+              size: "۱۰۰ مگابایت", developer: "Snowman", rating: "۴.۵ از ۵",
+              img: "", color1: "#00aacc", color2: "#003344", icon: "🏂" },
+
+            { id: 41, title: "Monument Valley", category: "موبایلی",
+              desc: "مونومنت ولی یک بازی پازل هنری و خلاقانه است. در این بازی با استفاده از خطای دید و ساختارهای غیرممکن، شخصیت را در محیط‌های زیبا و مرموز هدایت می‌کنید. گرافیک خیره‌کننده، موسیقی بی‌نظیر و معماهای خلاقانه از ویژگی‌های آن است. این بازی یکی از بهترین بازی‌های هنری موبایل است.",
+              features: "پازل | هنری | خطای دید | خلاقانه",
+              size: "۱۰۰ مگابایت", developer: "ustwo games", rating: "۴.۶ از ۵",
+              img: "", color1: "#cc6600", color2: "#442200", icon: "🏛" },
+
+            { id: 42, title: "Shadow Fight 2", category: "موبایلی",
+              desc: "شدو فایت ۲ یک بازی مبارزه‌ای محبوب و هیجان‌انگیز است. در این بازی با شخصیت‌های مختلف در برابر دشمنان قدرتمند مبارزه می‌کنید. گرافیک زیبا، مبارزات روان و شخصیت‌های متنوع از ویژگی‌های آن است. این بازی یکی از بهترین بازی‌های مبارزه‌ای موبایل است.",
+              features: "مبارزه‌ای | هیجان‌انگیز | شخصیت‌های متنوع | گرافیک زیبا",
+              size: "۲۰۰ مگابایت", developer: "Nekki", rating: "۴.۴ از ۵",
+              img: "", color1: "#333333", color2: "#000000", icon: "🥋" },
+
+            { id: 43, title: "Dragon Ball Legends", category: "موبایلی",
+              desc: "دراگون بال لجندز یک بازی مبارزه‌ای و کارتی محبوب بر اساس انیمه‌ی معروف دراگون بال است. در این بازی با شخصیت‌های محبوب این انیمه مانند گوکو، ویجیتا و... مبارزه می‌کنید. گرافیک انیمه‌ای زیبا، مبارزات سریع و شخصیت‌های متنوع از ویژگی‌های آن است. این بازی برای طرفداران انیمه‌ی دراگون بال بسیار جذاب است.",
+              features: "مبارزه‌ای | انیمه‌ای | کارتی | شخصیت‌های محبوب",
+              size: "۱ گیگابایت", developer: "Bandai Namco", rating: "۴.۴ از ۵",
+              img: "", color1: "#ff6600", color2: "#662200", icon: "🐉" },
+
+            { id: 44, title: "Naruto: Ultimate Ninja Storm", category: "موبایلی",
+              desc: "ناروتو: آلتیمیت نینجا استورم یک بازی مبارزه‌ای محبوب بر اساس انیمه‌ی ناروتو است. در این بازی با شخصیت‌های محبوب این انیمه مبارزه می‌کنید و داستان را دنبال می‌کنید. گرافیک انیمه‌ای زیبا، مبارزات سریع و شخصیت‌های متنوع از ویژگی‌های آن است. این بازی برای طرفداران ناروتو بسیار جذاب است.",
+              features: "مبارزه‌ای | انیمه‌ای | داستانی | شخصیت‌های محبوب",
+              size: "۱.۵ گیگابایت", developer: "Bandai Namco", rating: "۴.۳ از ۵",
+              img: "", color1: "#ff9900", color2: "#663300", icon: "🍥" },
+
+            { id: 45, title: "Dragon Quest VIII", category: "موبایلی",
+              desc: "دراگون کوئست ۸ یک بازی نقش‌آفرینی کلاسیک و محبوب است. در این بازی در دنیایی فانتزی و زیبا ماجراجویی می‌کنید، با هیولاها می‌جنگید و داستان را دنبال می‌کنید. گرافیک زیبا، داستان عمیق و گیم‌پلی کلاسیک از ویژگی‌های آن است. این بازی یکی از بهترین بازی‌های نقش‌آفرینی موبایل است.",
+              features: "نقش‌آفرینی | کلاسیک | داستان عمیق | فانتزی",
+              size: "۲ گیگابایت", developer: "Square Enix", rating: "۴.۵ از ۵",
+              img: "", color1: "#0066aa", color2: "#001133", icon: "🗡" },
+
+            { id: 46, title: "Final Fantasy VII", category: "موبایلی",
+              desc: "فاینال فانتزی ۷ یک بازی نقش‌آفرینی کلاسیک و افسانه‌ای است. در این بازی در دنیایی فانتزی و زیبا ماجراجویی می‌کنید، با دشمنان می‌جنگید و داستان عمیق و تأثیرگذار آن را دنبال می‌کنید. گرافیک زیبا، موسیقی بی‌نظیر و شخصیت‌های فراموش‌نشدنی از ویژگی‌های آن است. این بازی یکی از بهترین بازی‌های نقش‌آفرینی تاریخ است.",
+              features: "نقش‌آفرینی | کلاسیک | داستان عمیق | موسیقی بی‌نظیر",
+              size: "۲ گیگابایت", developer: "Square Enix", rating: "۴.۶ از ۵",
+              img: "", color1: "#333333", color2: "#000000", icon: "⚔" },
+
+            { id: 47, title: "NBA 2K Mobile", category: "موبایلی",
+              desc: "ان‌بی‌ای ۲کا موبایل یک بازی بسکتبالی محبوب و واقع‌گرایانه است. در این بازی تیم خود را بسازید، بازیکنان معروف NBA را استخدام کنید و در مسابقات مختلف شرکت کنید. گرافیک بالا، گیم‌پلی روان و حالت‌های متنوع از ویژگی‌های آن است. این بازی برای علاقه‌مندان به بسکتبال بسیار جذاب است.",
+              features: "بسکتبال | ورزشی | بازیکنان واقعی | گرافیک بالا",
+              size: "۱.۵ گیگابایت", developer: "2K Games", rating: "۴.۳ از ۵",
+              img: "", color1: "#cc3300", color2: "#440000", icon: "🏀" },
+
+            { id: 48, title: "Madden NFL Mobile", category: "موبایلی",
+              desc: "مدن ان‌اف‌ال موبایل یک بازی فوتبال آمریکایی محبوب است. در این بازی تیم خود را بسازید، بازیکنان معروف NFL را استخدام کنید و در مسابقات شرکت کنید. گرافیک بالا، گیم‌پلی روان و حالت‌های متنوع از ویژگی‌های آن است. این بازی برای علاقه‌مندان به فوتبال آمریکایی بسیار جذاب است.",
+              features: "فوتبال آمریکایی | ورزشی | بازیکنان واقعی | گرافیک بالا",
+              size: "۱.۵ گیگابایت", developer: "EA Sports", rating: "۴.۲ از ۵",
+              img: "", color1: "#006633", color2: "#002211", icon: "🏈" },
+
+            { id: 49, title: "Chess.com", category: "موبایلی",
+              desc: "چس دات کام یک بازی شطرنج آنلاین محبوب و حرفه‌ای است. در این بازی با بازیکنان سراسر دنیا شطرنج بازی می‌کنید، در مسابقات شرکت می‌کنید و مهارت‌های خود را ارتقا می‌دهید. رابط کاربری زیبا، امکانات آموزشی و حالت‌های مختلف از ویژگی‌های آن است. این بازی برای علاقه‌مندان به شطرنج بسیار جذاب است.",
+              features: "شطرنج | آنلاین | آموزشی | رقابتی",
+              size: "۱۰۰ مگابایت", developer: "Chess.com", rating: "۴.۶ از ۵",
+              img: "", color1: "#666666", color2: "#222222", icon: "♟" },
+
+            { id: 50, title: "Wordscapes", category: "موبایلی",
+              desc: "ورداسکیپس یک بازی کلمه‌ای و پازلی محبوب و آرامش‌بخش است. در این بازی با حروف داده‌شده کلمات جدید بسازید و معماها را حل کنید. مراحل متنوع، گرافیک زیبا و موسیقی آرامش‌بخش از ویژگی‌های آن است. این بازی هم سرگرم‌کننده است و هم به تقویت حافظه و دایره‌ی لغات کمک می‌کند.",
+              features: "کلمه‌ای | پازل | آرامش‌بخش | تقویت حافظه",
+              size: "۱۰۰ مگابایت", developer: "PeopleFun", rating: "۴.۵ از ۵",
+              img: "", color1: "#00aa66", color2: "#003322", icon: "🔤" }
         ];
 
-        var homePage = document.getElementById('homePage');
-        var categoryPage = document.getElementById('categoryPage');
-        var homeGrid = document.getElementById('homeGrid');
-        var categoryGrid = document.getElementById('categoryGrid');
-        var catPageTitle = document.getElementById('catPageTitle');
-        var catPageDesc = document.getElementById('catPageDesc');
-        var backToHomeBtn = document.getElementById('backToHomeBtn');
-        var modalOverlay = document.getElementById('modalOverlay');
-        var closeModal = document.getElementById('closeModal');
-        var catButtons = document.getElementsByClassName('cat-btn');
-
-        function renderCardsTo(container, games) {
-            container.innerHTML = '';
-            if (games.length === 0) {
-                container.innerHTML = '<p style="color:#ccc; text-align:center;">بازی‌ای در این دسته‌بندی یافت نشد.</p>';
-                return;
-            }
-            for (var i = 0; i < games.length; i++) {
-                var game = games[i];
+        function renderCards() {
+            var grid = document.getElementById('gamesGrid');
+            grid.innerHTML = '';
+            for (var i = 0; i < gamesData.length; i++) {
+                var game = gamesData[i];
                 var imgSrc = game.img ? game.img : makeSVG(game.title, game.color1, game.color2, game.icon);
 
                 var card = document.createElement('div');
@@ -688,52 +566,24 @@
                     '</div>' +
                     '<div class="game-info">' +
                         '<h3>' + game.title + '</h3>' +
-                        '<p>' + game.desc.substring(0, 130) + '...</p>' +
+                        '<p>' + game.desc + '</p>' +
                         '<div class="game-features">' + game.features + '</div>' +
                         '<div class="card-buttons">' +
-                            '<button class="read-more">مشاهده جزئیات</button>' +
-                            '<a class="download-btn" href="' + game.download + '" target="_blank">⬇ دانلود</a>' +
+                            '<button class="read-more" type="button" onclick="openGameModal(' + game.id + ')">مشاهده جزئیات</button>' +
                         '</div>' +
                     '</div>';
 
-                (function(g) {
-                    card.onclick = function(e) {
-                        var target = e.target || e.srcElement;
-                        if (target.tagName === 'A') return;
-                        openModal(g);
-                    };
-                })(game);
-
-                container.appendChild(card);
+                grid.appendChild(card);
             }
         }
 
-        function showHome() {
-            homePage.style.display = 'block';
-            categoryPage.style.display = 'none';
-            renderCardsTo(homeGrid, gamesData);
-            for (var k = 0; k < catButtons.length; k++) {
-                catButtons[k].className = 'cat-btn';
-            }
-            catButtons[0].className = 'cat-btn active';
-            window.scrollTo(0, 0);
-        }
-
-        function showCategoryPage(cat) {
-            homePage.style.display = 'none';
-            categoryPage.style.display = 'block';
-            catPageTitle.innerHTML = '🎮 بازی‌های ' + cat;
-            catPageDesc.innerHTML = categoryDescriptions[cat] || '';
-
-            var filtered = [];
+        function openGameModal(id) {
+            var game = null;
             for (var i = 0; i < gamesData.length; i++) {
-                if (gamesData[i].category === cat) filtered.push(gamesData[i]);
+                if (gamesData[i].id === id) { game = gamesData[i]; break; }
             }
-            renderCardsTo(categoryGrid, filtered);
-            window.scrollTo(0, 0);
-        }
+            if (!game) return;
 
-        function openModal(game) {
             var imgSrc = game.img ? game.img : makeSVG(game.title, game.color1, game.color2, game.icon);
             document.getElementById('modalImg').src = imgSrc;
             document.getElementById('modalTitle').innerHTML = game.title;
@@ -744,36 +594,19 @@
                 '<div><b>حجم:</b> ' + game.size + '</div>' +
                 '<div><b>سازنده:</b> ' + game.developer + '</div>' +
                 '<div><b>امتیاز کاربران:</b> ' + game.rating + '</div>';
-            document.getElementById('modalDownloadBtn').href = game.download;
-            modalOverlay.className = 'modal-overlay show';
+            document.getElementById('modalOverlay').className = 'modal-overlay show';
         }
 
-        closeModal.onclick = function() { modalOverlay.className = 'modal-overlay'; };
-        modalOverlay.onclick = function(e) {
-            var target = e.target || e.srcElement;
-            if (target === modalOverlay) modalOverlay.className = 'modal-overlay';
+        function closeGameModal() {
+            document.getElementById('modalOverlay').className = 'modal-overlay';
+        }
+
+        document.getElementById('modalOverlay').onclick = function(e) {
+            var ev = e || window.event;
+            if ((ev.target || ev.srcElement) === this) closeGameModal();
         };
 
-        backToHomeBtn.onclick = function() { showHome(); };
-
-        for (var j = 0; j < catButtons.length; j++) {
-            (function(btn) {
-                btn.onclick = function() {
-                    for (var k = 0; k < catButtons.length; k++) {
-                        catButtons[k].className = 'cat-btn';
-                    }
-                    btn.className = 'cat-btn active';
-                    var cat = btn.getAttribute('data-cat');
-                    if (cat === 'all') {
-                        showHome();
-                    } else {
-                        showCategoryPage(cat);
-                    }
-                };
-            })(catButtons[j]);
-        }
-
-        showHome();
+        renderCards();
     </script>
 </body>
 </html>
